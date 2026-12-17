@@ -1,0 +1,10 @@
+{
+  "description": "Monitora e diagnostica aquecedores elétricos em testes laboratoriais, ajudando equipes de engenharia e qualidade a identificar anomalias e analisar o desempenho.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
